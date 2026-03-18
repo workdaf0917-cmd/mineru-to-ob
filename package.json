@@ -1,0 +1,11 @@
+{
+  "name": "mineru-to-obsidian",
+  "description": "Convert PDF files to Obsidian-ready Markdown using MinerU 2.7.1. Creates a complete folder with markdown, images, and all supporting files in your Obsidian vault.",
+  "version": "1.0.0",
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "config": {
+    "mineruPath": "C:\\Users\\{username}\\.openclaw\\tools\\mineru",
+    "defaultVault": "D:\\Obsidian"
+  }
+}
